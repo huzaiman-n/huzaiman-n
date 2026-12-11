@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Huzaiman</h1>
-<h3 align="center">Chief Technical Officer @ Clan Castle</h3>
+<h3 align="center">Chief @ Clan Castle / Clash of clans</h3>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=huzaiman-n" alt="huzaiman-n" /></a> </p>
 
